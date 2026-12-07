@@ -13,7 +13,10 @@ Sou engenheiro de computação, trabalho com tecnologia e dados desde 2018 e hoj
 Sabe quando chega o fim do mês e alguém tem que juntar as mesmas planilhas, arrumar as colunas e remontar o relatório? No Desata, você monta o fluxo ligando caixas, vê o que saiu de cada etapa e reaproveita o trabalho quando os arquivos mudarem. Tudo roda no seu computador.
 
 <a href="https://github.com/Iquitim/Desata">
-  <img src="https://raw.githubusercontent.com/Iquitim/Desata/main/src/prodata/web/manual/img/overview.png" width="700" alt="Exemplo do manual do Desata: o fluxo de clientes e vendas no centro, a tabela de uma etapa à direita e os gráficos embaixo" />
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/Iquitim/Desata/main/src/prodata/web/manual/img/overview.png" />
+    <img src="./assets/projetos/desata-fluxo-visual.gif" width="700" alt="Demonstração do Desata em três etapas: montar o fluxo, conferir o que ficou sem par no cruzamento e visualizar o relatório." />
+  </picture>
 </a>
 
 Um detalhe que eu quis resolver: quando você cruza duas tabelas, o Desata mostra **o que encontrou par e o que ficou de fora**. Assim dá para saber de onde veio o número antes de colocar no relatório.
@@ -24,7 +27,12 @@ Um detalhe que eu quis resolver: quando você cruza duas tabelas, o Desata mostr
 
 Se um modelo se ajusta a tudo, ele aprende ruído. Se nunca muda, fica pra trás. Na LEBRE, o modelo continua prevendo o próximo valor enquanto testa alternativas em paralelo. Só troca a estrutura quando aparece evidência de melhora, com custo computacional fixo por passo.
 
-<img src="./assets/lebre.gif" width="350" alt="Animação da LEBRE prevendo o próximo ponto de uma série temporal" />
+<details>
+<summary>Ver a LEBRE comparando dois modelos</summary>
+
+<img src="./assets/projetos/lebre-antes-de-trocar.gif" width="700" alt="Gráfico ilustrativo com dados fictícios: a série muda, a LEBRE testa uma alternativa e só troca o modelo quando há evidência de melhora." />
+
+</details>
 
 A avaliação final da arquitetura v0.55 usou **84 séries reservadas**. Publiquei o critério de decisão, os resultados e onde o método ficou atrás, além do código para reproduzir.
 
@@ -37,6 +45,13 @@ Fiz o Pulse para organizar o que quero publicar no Bluesky, X e Threads. Dá par
 <a href="https://github.com/Iquitim/pulse#interface">
   <img src="https://raw.githubusercontent.com/Iquitim/pulse/main/docs/images/windows-v1.1.1/editor.png" width="600" alt="Editor do Pulse 1.1.1 na janela do Windows, com texto e prévia lado a lado" />
 </a>
+
+<details>
+<summary>Ver o editor e o calendário em sequência</summary>
+
+<img src="./assets/projetos/pulse-editor-e-calendario.gif" width="700" alt="Capturas reais do Pulse 1.1.1 no Windows: primeiro o editor com a prévia e depois o calendário editorial." />
+
+</details>
 
 [Ver as telas](https://github.com/Iquitim/pulse#interface) · [Baixar para Windows, macOS ou Linux](https://github.com/Iquitim/pulse/releases/latest)
 
