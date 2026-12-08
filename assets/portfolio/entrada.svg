@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 257" role="img" aria-labelledby="t d">
+  <title id="t">Silvano Lima</title>
+  <desc id="d">AI Enablement Lead. Dados, IA aplicada e código aberto. À direita, um diagrama decorativo com os três projetos: Desata, LEBRE e Pulse.</desc>
+  <defs>
+    <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="#304153" stroke-width="1" opacity=".62"/></pattern>
+    <clipPath id="crop"><rect x="1" y="1" width="878" height="255" rx="20"/></clipPath>
+  </defs>
+  <g clip-path="url(#crop)">
+    <rect width="880" height="257" fill="#101821"/>
+    <rect x="559" width="321" height="257" fill="#141f2b"/>
+    <rect x="559" width="321" height="257" fill="url(#grid)"/>
+    <path d="M559 0v257" stroke="#354657"/>
+    <path d="M32 33h27m-27 4h16" stroke="#a9c3d8" stroke-width="2"/>
+    <text x="72" y="40" fill="#9fb2c5" font-family="monospace" font-size="16" letter-spacing="2">IQUITIM / PORTFÓLIO</text>
+    <text x="32" y="115" fill="#f2f6fc" font-family="system-ui, sans-serif" font-size="58" font-weight="700" letter-spacing="-1">Silvano Lima</text>
+    <text x="35" y="156" fill="#c2d0dd" font-family="system-ui, sans-serif" font-size="28">AI Enablement Lead</text>
+    <path d="M35 183h486" stroke="#344555"/>
+    <text x="35" y="218" fill="#b3c7d9" font-family="system-ui, sans-serif" font-size="23">Dados, IA aplicada e código aberto</text>
+    <g fill="none" stroke-width="2.3">
+      <path d="M608 129h26V55h25" stroke="#72e1af"/>
+      <path d="M608 129h51" stroke="#ffc978"/>
+      <path d="M608 129h26v74h25" stroke="#75cfff"/>
+    </g>
+    <path d="M589 119h19v20h-19z" fill="#e0eaf4"/>
+    <path d="M594 124h9v10h-9z" fill="#141f2b"/>
+    <g font-family="monospace" font-size="17" font-weight="700">
+      <rect x="659" y="32" width="180" height="46" rx="9" fill="#152a2a" stroke="#72e1af"/>
+      <text x="676" y="61" fill="#b0f2d5">DESATA</text>
+      <path d="M778 54h10m8 0h10m8 0h9M788 50v8h8v-8zM806 50v8h8v-8z" stroke="#72e1af" stroke-width="1.5" fill="none"/>
+      <rect x="659" y="106" width="180" height="46" rx="9" fill="#2b251f" stroke="#ffc978"/>
+      <text x="676" y="135" fill="#ffe0a9">LEBRE</text>
+      <path d="m778 136 10-10 9 7 9-12 17 6" stroke="#ffc978" stroke-width="2" fill="none" stroke-linejoin="round"/>
+      <rect x="659" y="180" width="180" height="46" rx="9" fill="#162735" stroke="#75cfff"/>
+      <text x="676" y="209" fill="#bce7ff">PULSE</text>
+      <path d="M778 203h11l4-7 6 16 6-9h18" stroke="#75cfff" stroke-width="2" fill="none" stroke-linejoin="round"/>
+    </g>
+  </g>
+  <rect x="1" y="1" width="878" height="255" rx="20" fill="none" stroke="#3b4b5d"/>
+</svg>
