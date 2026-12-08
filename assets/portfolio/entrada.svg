@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 257" role="img" aria-labelledby="t d">
-  <title id="t">Silvano Lima</title>
+  <title id="t">Oi, eu sou o Silvano!</title>
   <desc id="d">AI Enablement Lead. Dados, IA aplicada e código aberto. À direita, um diagrama decorativo com os três projetos: Desata, LEBRE e Pulse.</desc>
   <defs>
     <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="#304153" stroke-width="1" opacity=".62"/></pattern>
@@ -12,7 +12,7 @@
     <path d="M559 0v257" stroke="#354657"/>
     <path d="M32 33h27m-27 4h16" stroke="#a9c3d8" stroke-width="2"/>
     <text x="72" y="40" fill="#9fb2c5" font-family="monospace" font-size="16" letter-spacing="2">IQUITIM / PORTFÓLIO</text>
-    <text x="32" y="115" fill="#f2f6fc" font-family="system-ui, sans-serif" font-size="58" font-weight="700" letter-spacing="-1">Silvano Lima</text>
+    <text x="32" y="115" fill="#f2f6fc" font-family="system-ui, sans-serif" font-size="45" font-weight="700" letter-spacing="-1">Oi, eu sou o Silvano!</text>
     <text x="35" y="156" fill="#c2d0dd" font-family="system-ui, sans-serif" font-size="28">AI Enablement Lead</text>
     <path d="M35 183h486" stroke="#344555"/>
     <text x="35" y="218" fill="#b3c7d9" font-family="system-ui, sans-serif" font-size="23">Dados, IA aplicada e código aberto</text>
