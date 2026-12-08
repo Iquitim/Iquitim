@@ -1,4 +1,4 @@
-<img src="./assets/silvano-banner.gif" width="744" alt="Banner anterior: Oi, eu sou o Silvano! Meu poder de luta? Mais de 8 mil linhas de dados!" />
+<img src="./assets/silvano-banner.gif" width="744" alt="Oi, eu sou o Silvano! Meu poder de luta? Mais de 8 mil linhas de dados!" />
 
 Gosto de pegar um problema meio enrolado e transformar em algo que dá para usar, entender e repetir. Hoje, como **AI Enablement Lead**, ajudo equipes a sair do “será que IA serve pra isso?” e chegar num teste que dá para avaliar. Também gosto de ensinar o que aprendo no caminho.
 
