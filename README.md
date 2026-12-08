@@ -1,7 +1,4 @@
-<picture>
-  <source media="(max-width: 600px)" srcset="./assets/portfolio/entrada-mobile.svg" />
-  <img src="./assets/portfolio/entrada.svg" width="880" alt="Oi, eu sou o Silvano! · AI Enablement Lead · Dados, IA aplicada e código aberto" />
-</picture>
+<img src="./assets/silvano-banner.gif" width="744" alt="Banner anterior: Oi, eu sou o Silvano! Meu poder de luta? Mais de 8 mil linhas de dados!" />
 
 Gosto de pegar um problema meio enrolado e transformar em algo que dá para usar, entender e repetir. Hoje, como **AI Enablement Lead**, ajudo equipes a sair do “será que IA serve pra isso?” e chegar num teste que dá para avaliar. Também gosto de ensinar o que aprendo no caminho.
 
@@ -82,10 +79,3 @@ Também já trabalhei com Pandas, scikit-learn, TensorFlow, XGBoost, OpenCV, AWS
 Gosto de trocar ideias sobre educação em tecnologia, código aberto e aplicações de IA e dados.
 
 [LinkedIn](https://www.linkedin.com/in/silvano-lima-barros) · [E-mail](mailto:silvano.limadebarros@gmail.com) · [Instagram](https://www.instagram.com/silvanoliba/)
-
-<details>
-<summary>Um pouco do visual anterior</summary>
-
-<img src="./assets/silvano-banner.gif" width="744" alt="Banner anterior: Oi, eu sou o Silvano! Meu poder de luta? Mais de 8 mil linhas de dados!" />
-
-</details>
