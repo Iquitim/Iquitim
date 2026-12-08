@@ -19,7 +19,7 @@ Gosto de pegar um problema meio enrolado e transformar em algo que dá para usar
 
 **Um detalhe:** no cruzamento de tabelas, dá para ver o que encontrou par e o que ficou de fora. Assim você sabe de onde veio o número antes de colocar no relatório.
 
-[Guia do produto (PDF)](https://github.com/Iquitim/Desata/blob/main/docs/guia/Desata-Guia-do-Produto.pdf) · [Ver o repositório](https://github.com/Iquitim/Desata) · [Baixar para Windows](https://github.com/Iquitim/Desata/releases/latest)
+[Baixar o Guia do Produto (PDF, 37 MB)](https://raw.githubusercontent.com/Iquitim/Desata/main/docs/guia/Desata-Guia-do-Produto.pdf) · [Ver o repositório](https://github.com/Iquitim/Desata) · [Baixar para Windows](https://github.com/Iquitim/Desata/releases/latest)
 
 ### 02 · LEBRE
 
