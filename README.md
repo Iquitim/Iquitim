@@ -1,6 +1,6 @@
 <picture>
   <source media="(max-width: 600px)" srcset="./assets/portfolio/entrada-mobile.svg" />
-  <img src="./assets/portfolio/entrada.svg" width="880" alt="Silvano Lima · AI Enablement Lead · Dados, IA aplicada e código aberto" />
+  <img src="./assets/portfolio/entrada.svg" width="880" alt="Oi, eu sou o Silvano! · AI Enablement Lead · Dados, IA aplicada e código aberto" />
 </picture>
 
 Gosto de pegar um problema meio enrolado e transformar em algo que dá para usar, entender e repetir. Hoje, como **AI Enablement Lead**, ajudo equipes a sair do “será que IA serve pra isso?” e chegar num teste que dá para avaliar. Também gosto de ensinar o que aprendo no caminho.
